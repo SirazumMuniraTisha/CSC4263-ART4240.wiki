@@ -1,0 +1,1 @@
+The game will show some background of a boy eats a capsule and the capsule reaches his stomach. Then the game begins inside the blood vessel. 
