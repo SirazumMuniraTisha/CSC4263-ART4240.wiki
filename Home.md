@@ -1,7 +1,7 @@
 # CHAMPI-CAPI
 
 ### Team Members:
-* Yalda Fazlaijadeh
+* Yalda Fazlalizadeh
 * Jeremy M Gremillion
 * Yen-Jung Chen
 * Sirazum Munira Tisha
