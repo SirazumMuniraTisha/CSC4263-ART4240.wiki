@@ -4,8 +4,6 @@
 # Scoring
 Score is tracked throughout gameplay. A scoreboard is located in the top-left corner of the screen. The score increments as the player [insert text here]. The maximum score attainable is [have to decide on this portion].
 
-#Weapons
-
 #Audio
 
 
