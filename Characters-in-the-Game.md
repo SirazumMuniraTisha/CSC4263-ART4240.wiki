@@ -20,6 +20,6 @@ Randomly generated throughout the game. These characters float across the game s
 
 ## 4. Friends (lymphocytes, phagocytes)
 ###B-Cells
-These aid the player. Colliding with one causes it to tag along with the player, and will provide a collision shield protecting the player from collisions that would damage them and pushing them away from the hazardous object. No time limit attached, but it dissipates after a few uses.
+These aid the player. Colliding with one causes it to tag along with the player, and will provide a collision shield as well as bullet shield, protecting the player from collisions and attacks from the enemies that would damage them and pushing them away from the hazardous object. No time limit attached, but it dissipates after a few uses.
 ###Helper-T Cells
 These improve the capsules natural abilities (speed, vacuum, or provides with an actual ranged weapon).
