@@ -6,7 +6,11 @@
 
 ##Controls
 
+It will be a Key board controlled one player game. All shooting, sucking and moving toward the goal will be done by pressing keys.
+
 ##Weapons
+
+Tentatively there will be two kinds of weapon for the capsule. One will be vacuum to suck the microbes and another will be a gun to shoot to the viruses and removing clots. The enemies will also use a gun to shoot at the capsule. 
 
 ##Special Facilities: 
 If the Capsule collect/get swallowed by lymphocytes and phagocytes they work as a shield for it and each will support two hits of bullets from the enemies.
