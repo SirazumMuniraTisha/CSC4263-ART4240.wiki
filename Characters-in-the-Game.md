@@ -1,6 +1,6 @@
 ## 1. Capsule (hero)  
 ###Characteristics
-Size is larger than most enemies in order to better differentiate onscreen. 
+The size is larger than most enemies to be better differentiate on screen. 
 ###Capabilities
 The capsule can move in a linear motion. Keyboard keys can be used to move Capsule upward or downward. Destroys enemies by sucking them in with front-facing vacuum. Can be hit by enemies that attack from top/bottom or by being hit by blasts which are not absorbable.
 
