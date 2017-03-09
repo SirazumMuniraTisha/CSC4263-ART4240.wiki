@@ -23,3 +23,5 @@ Randomly generated throughout the game. These characters float across the game s
 These aid the player. Colliding with one causes it to tag along with the player, and will provide a collision shield as well as bullet shield, protecting the player from collisions and attacks from the enemies that would damage them and pushing them away from the hazardous object. No time limit attached, but it dissipates after a few uses.
 ###Helper-T Cells
 These improve the capsules natural abilities (speed, vacuum, or provides with an actual ranged weapon).
+
+![](http://pre07.deviantart.net/3e08/th/pre/i/2017/068/5/5/fullsizerender__1__by_falgaia-db1py03.jpg)
