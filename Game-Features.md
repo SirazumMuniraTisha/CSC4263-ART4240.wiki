@@ -6,3 +6,5 @@ Score is tracked throughout gameplay. There will be two types of scoreboard.One 
 
 #Audio
 A sound track will play throughout gameplay. Special sound effects will be assigned to weapons, character movements, and successful attacks. The tempo of the background audio will change during the scenes where the player is being attacked by enemies.
+
+![](http://pre11.deviantart.net/87cd/th/pre/i/2017/068/8/0/fullsizerender_by_falgaia-db1py0h.jpg)
