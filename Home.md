@@ -1,4 +1,5 @@
-# CHAMPI-CAPI
+# Team TIMOJY
+## Game: Champi- Capi
 
 ### Team Members:
 * Yalda Fazlalizadeh
