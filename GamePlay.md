@@ -8,6 +8,7 @@ It will be a Key board controlled one player game. All shooting, sucking and mov
 * Spacebar Key - Shoot Player's gun
 * Shift Key - Activate suction gun
 * '0' Number Key - Pause game
+* esc key - Quit game (Appear a confirmation message box with yes and no buttons)
 
 ## Weapons
 Tentatively there will be two kinds of weapon for the capsule. One will be vacuum to suck the microbes and another will be a gun to shoot to the viruses and removing clots. The enemies will also use a gun to shoot at the capsule. 
