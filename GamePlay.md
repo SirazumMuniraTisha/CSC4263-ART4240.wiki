@@ -5,7 +5,7 @@ The time is limit, increasing number of microbes. Only sucking or shooting the m
 It will be a Key board controlled one player game. All shooting, sucking and moving toward the goal will be done by pressing keys.
 * Up-Arrow Key - Moves player in the upward direction
 * Down-Arrow Key - Moves player in the downward direction
-* Enter Key - Shoot Player's gun
+* Spacebar Key - Shoot Player's gun
 * Shift Key - Activate suction gun
 * '0' Number Key - Pause game
 
