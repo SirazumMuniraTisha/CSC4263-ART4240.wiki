@@ -9,7 +9,7 @@ The capsule can move in a linear motion. Keyboard keys can be used to move Capsu
 ### Fungi
 Segmented wall-like creatures. Would move by expanding one segment from head in either ^, v, <, > directions. Would be destroyed by absorbing its head, destroying the rest of the wall segments. Damages player through contact. (If auto-scroll, if player fails to destroy it, would take a hit but pass through it to continue the level.)
 ### Viruses
-Common enemy that comes from offscreen and damages player by knocking into them. Paths they take are pre-determined, and do not actively chase the player. Different virus types have different movement patterns. (They have better things to do than fight Capsules, since capsules don’t fight viruses medically speaking)
+Common enemy that comes from offscreen and damages player by knocking into them. Paths they take are pre-determined, but they will chase the player if they are in a 10 float range of the player. Different virus types have different movement patterns. (They have better things to do than fight Capsules, since capsules don’t fight viruses medically speaking)
 ### Bacteria
 Actively attacks the player. Some bacteria will fire shots at the player, dealing damage to the player. Otherwise, they will likely chase the player with various movement patterns. 
 ### Clots
