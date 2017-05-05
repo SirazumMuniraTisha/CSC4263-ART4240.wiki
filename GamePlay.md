@@ -5,8 +5,9 @@ Only sucking or shooting the microbes and harmful characters will increase the s
 It will be a Key board controlled one player game. All shooting, sucking and moving toward the goal will be done by pressing keys.
 * Up-Arrow Key - Moves player in the upward direction
 * Down-Arrow Key - Moves player in the downward direction
+* Right-Arrow Key - Moves player in the forward direction
+* Left-Arrow Key - Moves player in the opposite/left direction
 * Spacebar Key - Shoot Player's gun
-* Shift Key - Activate suction gun
 * '0' Number Key - Pause game
 * esc key - Pause Screen (which has option to restart,main menu and quit).
 
