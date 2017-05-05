@@ -12,7 +12,7 @@ It will be a Key board controlled one player game. All shooting, sucking and mov
 * esc key - Pause Screen (which has option to restart,main menu and quit).
 
 ## Weapons
-Tentatively there will be two kinds of weapon for the capsule. One will be vacuum to suck the microbes and another will be a gun to shoot to the viruses and removing clots. The enemies will also use a gun to shoot at the capsule. 
+There will be two kinds of weapon for the capsule. One will be vacuum to suck the microbes and another will be a gun to shoot to the viruses and removing clots. The enemies will also use a gun to shoot at the capsule. 
 
 ## Special Facilities: 
 If the Capsule collect or get swallowed by lymphocytes and phagocytes, they work as a shield for the Capsule and each will support two hits of bullets from the enemies.
