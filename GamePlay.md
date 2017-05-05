@@ -1,5 +1,5 @@
 ## Challenges: 
-The time is limit, increasing number of microbes. Only sucking or shooting the microbes and harmful characters will increase the score. If it shoots lymphocyte, phagocytes, red blood cells (regular blood cells or its useful contributors) then the score (life) decreases, so capsule needs to avoid them. The harmful microbes’ shoot back and it decreases the life as well.
+Only sucking or shooting the microbes and harmful characters will increase the score. If it shoots lymphocyte, phagocytes, red blood cells (regular blood cells or its useful contributors) then the score (life) decreases, so capsule needs to avoid them. The harmful microbes’ shoot back and it decreases the life as well.
 
 ## Controls
 It will be a Key board controlled one player game. All shooting, sucking and moving toward the goal will be done by pressing keys.
@@ -8,7 +8,7 @@ It will be a Key board controlled one player game. All shooting, sucking and mov
 * Spacebar Key - Shoot Player's gun
 * Shift Key - Activate suction gun
 * '0' Number Key - Pause game
-* esc key - Quit game (Appear a confirmation message box with yes and no buttons)
+* esc key - Pause Screen (which has option to restart,main menu and quit).
 
 ## Weapons
 Tentatively there will be two kinds of weapon for the capsule. One will be vacuum to suck the microbes and another will be a gun to shoot to the viruses and removing clots. The enemies will also use a gun to shoot at the capsule. 
